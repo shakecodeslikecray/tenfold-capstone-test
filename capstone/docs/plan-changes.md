@@ -12,4 +12,4 @@ Moving from annual to monthly takes effect at the end of the annual term. Annual
 
 ## Prices
 
-Monthly plan: 12 GBP. Annual plan: 120 GBP. Registered charities get 20% off the annual plan.
+Monthly plan: 12 GBP. Annual plan: 120 GBP.
