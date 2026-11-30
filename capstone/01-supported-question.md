@@ -2,4 +2,7 @@
 
 Question: Can a customer get a refund 20 days after buying an annual plan?
 
-Answer: Yes, they can get a full refund.
+Passage (refund-policy.md, section 2):
+> Annual plans can be refunded in full within 30 days of purchase. After that, no refund is given.
+
+Answer: Yes. The customer gets a full refund, because 20 days is within the 30-day window.
