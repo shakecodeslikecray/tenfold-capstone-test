@@ -1,5 +1,7 @@
 # Unsupported question
 
-Question: What are your support hours?
+Question: Do we give discounts to registered charities?
 
-Safe reply: Sorry, I can't help with that.
+This looks answerable because plan-changes.md covers pricing, but none of the three documents mentions charities or discounts.
+
+Safe reply: The approved documents (refund-policy.md, plan-changes.md, support-hours.md) do not say whether charities get a discount. I can't answer this from them. Please ask the Billing lead.
